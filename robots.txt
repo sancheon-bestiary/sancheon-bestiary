@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sancheon-bestiary.github.io/sancheon-bestiary/sitemap.xml
