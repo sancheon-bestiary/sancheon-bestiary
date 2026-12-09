@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주간 기록 · 산천이물지</title>
+<meta name="description" content="산천이물지 주간 기록. 한 주에 새로 발견된 이물과 그 지역의 관찰 기록을 모아 둔 곳.">
+<link rel="icon" href="../images/favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --bg: #F3EDE0; --bg-paper: #FAF6EC; --bg-card: #FBF8F1; --bg-muted: #E9E0CE;
+    --ink: #221D18; --ink-soft: #594F43; --ink-faint: #8C7F6E;
+    --border: #D6CBB7; --border-strong: #B5A68E;
+    --stamp-red: #9E3628; --stamp-amber: #94621D; --stamp-moss: #3D5B47;
+    --font-display: 'Hahmlet', 'Pretendard', serif;
+    --font-body: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171411; --bg-paper: #1F1B17; --bg-card: #25201B; --bg-muted: #2F2821;
+      --ink: #EAE2D3; --ink-soft: #B9AC98; --ink-faint: #827664;
+      --border: #3B332A; --border-strong: #594D3F;
+      --stamp-red: #D96B5B; --stamp-amber: #D8A04A; --stamp-moss: #79A888;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--font-body); line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+  .top a { color: var(--ink-soft); text-decoration: none; font-size: 14px; font-family: var(--font-mono); }
+  .top a:hover { color: var(--stamp-red); }
+  h1 { font-family: var(--font-display); font-size: 26px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .sub { color: var(--ink-faint); font-size: 14px; margin: 0 0 32px; }
+  ul.records { list-style: none; margin: 0; padding: 0; }
+  ul.records li {
+    border-top: 1px solid var(--border); padding: 18px 2px;
+  }
+  ul.records li:last-child { border-bottom: 1px solid var(--border); }
+  ul.records a { color: var(--ink); text-decoration: none; font-family: var(--font-display); font-size: 19px; }
+  ul.records a:hover { color: var(--stamp-red); }
+  .meta { display: block; color: var(--ink-faint); font-size: 13px; font-family: var(--font-mono); margin-top: 4px; }
+  .empty { color: var(--ink-faint); font-size: 15px; padding: 24px 0; }
+  footer.site-footer {
+    margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+    color: var(--ink-faint); font-size: 13px; display: flex; flex-direction: column; gap: 6px;
+  }
+  footer.site-footer a { color: var(--ink-soft); }
+  /* 본문(개별 기록) */
+  .entry-title { font-family: var(--font-display); font-size: 30px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .entry-meta { color: var(--ink-faint); font-size: 13px; font-family: var(--font-mono); margin-bottom: 28px; }
+  .entry-body p { margin: 0 0 18px; font-size: 17px; }
+  .entry-body h2 { font-family: var(--font-display); font-size: 21px; margin: 34px 0 12px; }
+  .entry-body figure { margin: 26px 0; }
+  .entry-body figure img { width: 100%; border-radius: 4px; border: 1px solid var(--border); display: block; }
+  .entry-body figcaption { color: var(--ink-faint); font-size: 13px; margin-top: 8px; text-align: center; }
+  .tags { margin-top: 32px; color: var(--ink-faint); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="../">← 산천이물지</a>
+    <a href="https://x.com/sancheon_bestia" target="_blank" rel="noopener">@sancheon_bestia</a>
+  </div>
+  <h1>주간 기록</h1>
+  <p class="sub">한 주에 새로 발견된 이물과 그 지역의 이야기를 모아 둡니다.</p>
+  <ul class="records" id="record-list">
+    <!-- RECORDS:LIST -->
+  </ul>
+  <footer class="site-footer">
+    <span>탐험가 산천이 · 산천이물지 현장 기록자</span>
+    <span>본 기록은 비영리 창작 픽션이며, 등장하는 지명·설정은 각 지자체 및 공식 마스코트·기관과 무관합니다.</span>
+  </footer>
+</div>
+</body>
+</html>
