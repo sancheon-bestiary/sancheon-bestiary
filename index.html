@@ -214,6 +214,27 @@
     object-position: 50% 50%;
   }
 
+  /* 표지 사진 전체가 메인 화면으로 가는 링크 */
+  .hero-link {
+    position: absolute;
+    inset: 0;
+    display: block;
+    cursor: pointer;
+    color: inherit;
+    text-decoration: none;
+    border-radius: inherit;
+  }
+  .hero-link:focus-visible {
+    z-index: 3;
+    outline: 2px solid var(--stamp-red);
+    outline-offset: -3px;
+  }
+  /* 겹쳐 놓은 표지판·인장은 클릭을 가로채지 않고 링크로 통과시킨다 */
+  .hero-banner .hero-seal,
+  .hero-banner .hero-plate {
+    pointer-events: none;
+  }
+
   .hero-banner::after {
     content: "";
     position: absolute;
@@ -1283,7 +1304,9 @@
 <div class="app-shell">
   <header class="journal-header">
     <figure class="hero-banner">
-      <img src="images/cover.webp" width="1400" height="560" alt="해 질 녘 강변, 《산천이물지》 표지판이 선 난간에 앉아 강 건너 노을을 바라보는 망토 두른 탐험가" fetchpriority="high" decoding="async">
+      <a class="hero-link" id="heroLink" href="./" aria-label="산천이물지 메인 화면으로 이동" title="메인 화면으로 이동">
+        <img src="images/cover.webp" width="1400" height="560" alt="해 질 녘 강변, 《산천이물지》 표지판이 선 난간에 앉아 강 건너 노을을 바라보는 망토 두른 탐험가" fetchpriority="high" decoding="async">
+      </a>
       <div class="seal-badge hero-seal">異物圖鑑</div>
       <figcaption class="hero-plate">
         <span>FIELD SURVEY · 江邊 黃昏</span>
@@ -2425,6 +2448,37 @@
   document.addEventListener("keydown", e => {
     if (e.key === "Escape") closeLightbox();
   });
+
+  // 상단 표지 사진을 누르면 어느 화면에 있든 메인 화면(목록·여지도 첫 화면)으로 돌아간다
+  function goMain() {
+    hideLightbox();
+    selectedId = null;
+    currentView = "main";
+    mobileShowDetail = false;
+    syncMobileView();
+    render();
+    const hasDeepLink = !!(location.hash || "").replace(/^#/, "");
+    if (hasDeepLink && window.history && history.pushState) {
+      try {
+        history.pushState({ view: "main", pushed: true }, "", HISTORY_BASE);
+      } catch (e) {
+        /* 파일 프로토콜 등 히스토리를 못 쓰는 환경은 무시 */
+      }
+    }
+    const toTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
+    toTop();
+    window.requestAnimationFrame(toTop);
+  }
+
+  const heroLink = document.getElementById("heroLink");
+  if (heroLink) {
+    heroLink.addEventListener("click", event => {
+      if (event.defaultPrevented) return;
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      goMain();
+    });
+  }
   function initHistory() {
     // 주소창 해시(#001, #001/image)로 바로 열기 지원. 해시가 없으면 메인 상태.
     const raw = (location.hash || "").replace(/^#/, "");
