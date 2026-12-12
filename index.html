@@ -2451,18 +2451,21 @@
 
   // 상단 표지 사진을 누르면 어느 화면에 있든 메인 화면(목록·여지도 첫 화면)으로 돌아간다
   function goMain() {
+    const leavingDetail = currentView !== "main" || mobileShowDetail || lightboxOpen ||
+      !!(location.hash || "").replace(/^#/, "");
     hideLightbox();
-    selectedId = null;
-    currentView = "main";
-    mobileShowDetail = false;
-    syncMobileView();
-    render();
-    const hasDeepLink = !!(location.hash || "").replace(/^#/, "");
-    if (hasDeepLink && window.history && history.pushState) {
-      try {
-        history.pushState({ view: "main", pushed: true }, "", HISTORY_BASE);
-      } catch (e) {
-        /* 파일 프로토콜 등 히스토리를 못 쓰는 환경은 무시 */
+    if (leavingDetail) {
+      selectedId = null;
+      currentView = "main";
+      mobileShowDetail = false;
+      syncMobileView();
+      render();
+      if (window.history && history.pushState) {
+        try {
+          history.pushState({ view: "main", pushed: true }, "", HISTORY_BASE);
+        } catch (e) {
+          /* 파일 프로토콜 등 히스토리를 못 쓰는 환경은 무시 */
+        }
       }
     }
     const toTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
