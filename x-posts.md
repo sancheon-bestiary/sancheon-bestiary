@@ -172,14 +172,34 @@ https://x.com/sancheon_bestia/status/2133739244938277240
 ```
 (삽화: images/015.webp · 업로드용 PNG는 work/tmp_geo/orig_png/015.png)
 
-## 016 · 나루불 (서울 마포) — 다음 큐
+## 016 · 나루불 (서울 마포) — 게시 완료 2026-12-18 21:21 (저녁 회차)
+https://x.com/sancheon_bestia/status/2133900546235052239
 ```
 [이물기록-016] 나루불 | 서울 마포
 홍대·합정의 버려진 케이블과 조명 갓, 마포나루 닻줄 삼실이 엮여 만든 사람 형상. 가슴의 등잔불이 비추는 바닥에만 옛 마포나루 물길이 드러나고, 불이 꺼지면 다시 도로로 돌아온다.
 전체 기록 👉 https://sancheon-bestiary.github.io/sancheon-bestiary/#016
 #산천이물지 #마포
 ```
-(삽화: images/016.webp · 업로드용 PNG는 work/tmp_geo/orig_png/016.png)
+(삽화: images/016.webp · 업로드용 PNG는 work/tmp_geo/orig_png/016.png · 화면 카운터 18자 여유)
+
+## 017 · 물마루 (강원 춘천) — 게시 완료 2026-12-18 21:37 (016과 16분 간격)
+https://x.com/sancheon_bestia/status/2133904525031563696
+```
+[이물기록-017] 물마루 | 강원 춘천
+소양강댐에 잠긴 옛 마을의 기와·용마루, 방류관 물때, 유람선 흘수 도료가 밤사이 붙어 만든 경사진 지붕 판. 방류 때만 의암호 위로 등성이 드러나고, 배가 지나가면 지붕 위에 굴뚝 하나가 남는다.
+전체 기록 👉 https://sancheon-bestiary.github.io/sancheon-bestiary/#017
+#산천이물지 #춘천
+```
+(삽화: images/017.webp · 업로드용 PNG는 work/tmp_geo/orig_png/017.png · 약 277/280)
+
+## 018 · 물시루 (제주 서귀포) — 다음 큐
+```
+[이물기록-018] 물시루 | 제주 서귀포
+하논 화산흙과 올레 돌담 현무암, 정방폭포 소금기, 올레시장 갈치 소금물이 엉긴 접시형 이물. 비 온 뒤 고인 물에 비친 구름이 하늘과 반대로 흐르고, 마른 날엔 돌담 아래 바위와 구별되지 않는다.
+전체 기록 👉 https://sancheon-bestiary.github.io/sancheon-bestiary/#018
+#산천이물지 #서귀포
+```
+(삽화: images/018.webp · 업로드용 PNG는 work/tmp_geo/orig_png/018.png · 약 279/280)
 
 ## 게시 작업 때 확인된 것
 - 이미지 첨부는 작성창의 `Add media`(e247)에 `browser_upload`로 파일 경로를 직접 넘기면 링크 카드가 사라지고 이미지가 붙는다. 업로드 progressbar가 사라진 것을 확인한 뒤 **텍스트 영역을 먼저 클릭**하고 `Ctrl+Enter`를 눌러야 전송된다(버튼에 포커스가 가 있으면 Ctrl+Enter가 먹지 않는다).
