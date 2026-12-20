@@ -211,6 +211,26 @@ https://x.com/sancheon_bestia/status/2134109993322660270
 #산천이물지 #대구
 ```
 
+## 020 · 성긋 (경기 수원) — 게시 완료 2026-12-20 10:27 (오전 회차)
+https://x.com/sancheon_bestia/status/2134460559840133279
+(이미지: images/020.webp를 PNG로 변환해 첨부(`work/tmp_geo/orig_png/020_post.png`) · 문자 가중치 258/280)
+```
+[이물기록-020] 성긋 | 경기 수원
+수원화성 축성석을 닮은 회갈색 등딱지에 각자(刻字)가 음각처럼 박힌 네 발 도마뱀. 밤마다 성곽을 한 칸씩 옮겨 다니고, 통닭거리 환풍구에서 배를 데운 기름이 발바닥에 배어 있다.
+전체 기록 👉 https://sancheon-bestiary.github.io/sancheon-bestiary/#020
+#산천이물지 #수원
+```
+
+## 021 · 묵상 (서울 종로) — 게시 완료 2026-12-20 10:44 (020과 17분 간격)
+https://x.com/sancheon_bestia/status/2134464854245380244
+(이미지: images/021.webp를 PNG로 변환해 첨부(`work/tmp_geo/orig_png/021_post.png`) · 화면 카운터 4자 여유(276/280))
+```
+[이물기록-021] 묵상 | 서울 종로
+궁궐 처마의 잡상 줄 사이에 앉아 하룻밤 사이 하나 더 늘어나 보이게 하는 검은 야행성 짐승. 등줄기 털결은 암막새 무늬 비늘처럼 돋았고, 먹물 밴 발바닥과 긴 꼬리가 담벽에 글씨처럼 자국을 남긴다.
+전체 기록 👉 https://sancheon-bestiary.github.io/sancheon-bestiary/#021
+#산천이물지 #종로
+```
+
 ## 게시 작업 때 확인된 것
 - 이미지 첨부는 작성창의 `Add media`(e247)에 `browser_upload`로 파일 경로를 직접 넘기면 링크 카드가 사라지고 이미지가 붙는다. 업로드 progressbar가 사라진 것을 확인한 뒤 **텍스트 영역을 먼저 클릭**하고 `Ctrl+Enter`를 눌러야 전송된다(버튼에 포커스가 가 있으면 Ctrl+Enter가 먹지 않는다).
 - x.com 작성창에서 Post 버튼은 모달 위 오버레이 때문에 ref 클릭이 막힌다. 텍스트 입력 후 **Ctrl+Enter**로 게시하면 정상 전송된다.
